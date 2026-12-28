@@ -6,9 +6,9 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Portfolio-En construction...-0e75b6?style=flat-square&logo=google-chrome&logoColor=white" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/nodshleymarcelin"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/max-caleb-faustin-453a03367/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:contact.maxfaustin@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-</p> 
+</p>
 </h2>
 
 🟢 **Recherche actuellement :** un stage en électronique, Été 2027 · **Basée au Québec**
